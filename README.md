@@ -68,8 +68,5 @@ python3 app/main.py
 ```bash
 python3 app/main.py 2026-12-24
 ```
-```bash
-python3 -m pytest tests
-```
 
-Opomba: Vsa koda je bila napisano ročno, pri nekaterih zahtevnejših korakih, smo si morali pomagati s umetno inteligenco, kar je tudi napisano pri določenih datotekah v README.md.  
+Opomba: Vsa koda je bila napisano ročno, pri nekaterih zahtevnejših korakih, smo si morali pomagati z umetno inteligenco, kar je tudi napisano pri določenih datotekah v README.md.  
